@@ -11,10 +11,10 @@ decided stays marked as an open question, so your coding agent asks instead of g
 
 See a finished example: [a reading-group app's spec, and the conversation that wrote it](examples/shelf/).
 
-> Research by Tiran Dagan and William Eiers at [Stevens Institute of Technology](https://www.stevens.edu/),
-> from a study of specification-driven development. The same pages are also written in reverse,
-> from a finished application's records, so that an agent can rebuild it; that half is not in
-> this repository.
+<table><tr>
+<td width="180" valign="middle"><a href="https://www.stevens.edu/"><img src="assets/stevens-logo.png" width="160" alt="Stevens Institute of Technology" /></a></td>
+<td valign="middle">Research by Tiran Dagan and William Eiers at <a href="https://www.stevens.edu/">Stevens Institute of Technology</a>, from a study of specification-driven development. The same pages are also written in reverse, from a finished application's records, so that an agent can rebuild it; that half is not in this repository.</td>
+</tr></table>
 
 ## Quick start
 
