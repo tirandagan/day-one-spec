@@ -1,0 +1,8 @@
+# Task 03: Mark a book read
+
+Goal: A member marks a book the group has read, with a one-line note. [t:02-14]
+Read: [the capability](../capabilities/03_mark_a_book_read.md); [Book](../data.md#book); [Member](../data.md#member); [A field that is missing or too long](../rules.md#a-field-that-is-missing-or-too-long); [A book no longer on the list](../rules.md#a-book-no-longer-on-the-list); [A visitor who tries to change the list](../rules.md#a-visitor-who-tries-to-change-the-list); [A change that is not saved](../rules.md#a-change-that-is-not-saved); [Who may do what](../access.md#who-may-do-what) [t:03-5]
+Session: Start this task in a fresh session that loads only INDEX.md, this file, the pages Read links, and decisions_log.md. [t:kit]
+Plan: Before coding, write `logs/03_plan.md`: what you will build, in what order, what you assume. [t:kit]
+Work: Turn the Example and each Done-when line into a failing test, one at a time; make it pass, then commit. Never change a test's assertion in the same commit as the code it checks. After three red tries, revert to the last green commit, log why in decisions_log.md, and take a smaller step. [t:kit]
+Done when: A marked book appears first among the books read, with its note, who marked it and the date. [t:02-18] See [A field that is missing or too long](../rules.md#a-field-that-is-missing-or-too-long). [t:03-7] A book already marked read cannot be marked again, and the member is shown the note already given. [t:02-16] See [A book no longer on the list](../rules.md#a-book-no-longer-on-the-list). [t:03-7] See [A visitor who tries to change the list](../rules.md#a-visitor-who-tries-to-change-the-list). [t:03-7] See [A change that is not saved](../rules.md#a-change-that-is-not-saved). [t:03-7]
