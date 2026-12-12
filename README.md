@@ -149,6 +149,7 @@ codebase.
 - [Reference: command lines, the pages, the questions, troubleshooting](docs/reference.md)
 - [How the skill runs the stages](SKILL.md)
 - [The layout and the rules every sentence follows](kit/instruments/spec_kit_v1/layout.md)
+- [Where it comes from: the study, ShipKit, the sources, the credits](docs/provenance.md)
 
 ## Questions or feedback
 
@@ -165,6 +166,7 @@ Cockburn's *Writing Effective Use Cases* (2001), the requirements standard
 *Software Requirements* (3rd edition, 2013), and the practice of keeping an agent's knowledge as a
 linked wiki of small pages read on demand. The checker verifies structure (indexing, links,
 traces, restatement, implementation names); it cannot judge whether an answer is a good requirement.
+The full provenance, with credits, is in [docs/provenance.md](docs/provenance.md).
 
 ## License
 
