@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 600" width="900" height="600" role="img" aria-label="Eight prompts, run in order, each writing its pages of the spec">
+<rect width="900" height="600" rx="14" fill="#f3f5f8"/>
+<text x="40" y="38" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="13" fill="#5b6574">you answer, one prompt at a time</text>
+<text x="520" y="38" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="13" fill="#5b6574">the pages it writes into spec/</text>
+<rect x="40" y="70" width="400" height="44" rx="8" fill="#ffffff" stroke="#3a4db0" stroke-width="1.5"/>
+<text x="54" y="89" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="13" font-weight="600" fill="#1a212b">01_product.md</text>
+<text x="54" y="106" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="12" fill="#5b6574">purpose, users, scope</text>
+<path d="M440 92 H500" stroke="#5b6574" stroke-width="1.4" fill="none"/><path d="M494 87 L502 92 L494 97" fill="#5b6574"/>
+<rect x="520" y="78" width="340" height="28" rx="6" fill="#ffffff" stroke="#d2d8e0"/>
+<text x="532" y="97" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="12.5" fill="#1a212b">product.md</text>
+<path d="M240 114 V128" stroke="#3a4db0" stroke-width="1.6" fill="none"/><path d="M235 122 L240 128 L245 122" fill="#3a4db0"/>
+<rect x="40" y="128" width="400" height="44" rx="8" fill="#ffffff" stroke="#3a4db0" stroke-width="1.5"/>
+<text x="54" y="147" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="13" font-weight="600" fill="#1a212b">02_capabilities.md</text>
+<text x="54" y="164" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="12" fill="#5b6574">one page per thing a user can do</text>
+<path d="M440 150 H500" stroke="#5b6574" stroke-width="1.4" fill="none"/><path d="M494 145 L502 150 L494 155" fill="#5b6574"/>
+<rect x="520" y="136" width="340" height="28" rx="6" fill="#ffffff" stroke="#d2d8e0"/>
+<text x="532" y="155" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="12.5" fill="#1a212b">capabilities/NN.md</text>
+<path d="M240 172 V186" stroke="#3a4db0" stroke-width="1.6" fill="none"/><path d="M235 180 L240 186 L245 180" fill="#3a4db0"/>
+<rect x="40" y="186" width="400" height="44" rx="8" fill="#ffffff" stroke="#3a4db0" stroke-width="1.5"/>
+<text x="54" y="205" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="13" font-weight="600" fill="#1a212b">03_data_and_rules.md</text>
+<text x="54" y="222" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="12" fill="#5b6574">what is remembered; shared rules</text>
+<path d="M440 208 H500" stroke="#5b6574" stroke-width="1.4" fill="none"/><path d="M494 203 L502 208 L494 213" fill="#5b6574"/>
+<rect x="520" y="194" width="340" height="28" rx="6" fill="#ffffff" stroke="#d2d8e0"/>
+<text x="532" y="213" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="12.5" fill="#1a212b">data.md · rules.md</text>
+<path d="M240 230 V244" stroke="#3a4db0" stroke-width="1.6" fill="none"/><path d="M235 238 L240 244 L245 238" fill="#3a4db0"/>
+<rect x="40" y="244" width="400" height="44" rx="8" fill="#ffffff" stroke="#3a4db0" stroke-width="1.5"/>
+<text x="54" y="263" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="13" font-weight="600" fill="#1a212b">04_access.md</text>
+<text x="54" y="280" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="12" fill="#5b6574">who may do what; personal data</text>
+<path d="M440 266 H500" stroke="#5b6574" stroke-width="1.4" fill="none"/><path d="M494 261 L502 266 L494 271" fill="#5b6574"/>
+<rect x="520" y="252" width="340" height="28" rx="6" fill="#ffffff" stroke="#d2d8e0"/>
+<text x="532" y="271" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="12.5" fill="#1a212b">access.md</text>
+<path d="M240 288 V302" stroke="#3a4db0" stroke-width="1.6" fill="none"/><path d="M235 296 L240 302 L245 296" fill="#3a4db0"/>
+<rect x="40" y="302" width="400" height="44" rx="8" fill="#ffffff" stroke="#3a4db0" stroke-width="1.5"/>
+<text x="54" y="321" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="13" font-weight="600" fill="#1a212b">05_qualities_and_services.md</text>
+<text x="54" y="338" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="12" fill="#5b6574">targets; outside services</text>
+<path d="M440 324 H500" stroke="#5b6574" stroke-width="1.4" fill="none"/><path d="M494 319 L502 324 L494 329" fill="#5b6574"/>
+<rect x="520" y="310" width="340" height="28" rx="6" fill="#ffffff" stroke="#d2d8e0"/>
+<text x="532" y="329" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="12.5" fill="#1a212b">qualities.md · constraints.md</text>
+<path d="M240 346 V360" stroke="#3a4db0" stroke-width="1.6" fill="none"/><path d="M235 354 L240 360 L245 354" fill="#3a4db0"/>
+<rect x="40" y="360" width="400" height="44" rx="8" fill="#ffffff" stroke="#3a4db0" stroke-width="1.5"/>
+<text x="54" y="379" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="13" font-weight="600" fill="#1a212b">06_roadmap_and_tasks.md</text>
+<text x="54" y="396" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="12" fill="#5b6574">order of work; open decisions</text>
+<path d="M440 382 H500" stroke="#5b6574" stroke-width="1.4" fill="none"/><path d="M494 377 L502 382 L494 387" fill="#5b6574"/>
+<rect x="520" y="368" width="340" height="28" rx="6" fill="#ffffff" stroke="#d2d8e0"/>
+<text x="532" y="387" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="12.5" fill="#1a212b">roadmap.md · tasks/ · left_to_builder.md</text>
+<path d="M240 404 V418" stroke="#3a4db0" stroke-width="1.6" fill="none"/><path d="M235 412 L240 418 L245 412" fill="#3a4db0"/>
+<rect x="40" y="418" width="400" height="44" rx="8" fill="#ffffff" stroke="#3a4db0" stroke-width="1.5" stroke-dasharray="6 4"/>
+<text x="54" y="437" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="13" font-weight="600" fill="#1a212b">07_design (optional).md</text>
+<text x="54" y="454" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="12" fill="#5b6574">the builder's pages</text>
+<path d="M440 440 H500" stroke="#5b6574" stroke-width="1.4" fill="none"/><path d="M494 435 L502 440 L494 445" fill="#5b6574"/>
+<rect x="520" y="426" width="340" height="28" rx="6" fill="#ffffff" stroke="#d2d8e0"/>
+<text x="532" y="445" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="12.5" fill="#1a212b">design/</text>
+<path d="M240 462 V476" stroke="#3a4db0" stroke-width="1.6" fill="none"/><path d="M235 470 L240 476 L245 470" fill="#3a4db0"/>
+<rect x="40" y="476" width="400" height="44" rx="8" fill="#ffffff" stroke="#3a4db0" stroke-width="1.5"/>
+<text x="54" y="495" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="13" font-weight="600" fill="#1a212b">08_index_and_check.md</text>
+<text x="54" y="512" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="12" fill="#5b6574">the index; the self-check</text>
+<path d="M440 498 H500" stroke="#5b6574" stroke-width="1.4" fill="none"/><path d="M494 493 L502 498 L494 503" fill="#5b6574"/>
+<rect x="520" y="484" width="340" height="28" rx="6" fill="#ffffff" stroke="#d2d8e0"/>
+<text x="532" y="503" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="12.5" fill="#1a212b">INDEX.md · check_log.md</text>
+<rect x="40" y="534" width="820" height="40" rx="8" fill="#ffffff" stroke="#2a774a" stroke-width="1.5"/>
+<text x="54" y="551" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="13" font-weight="600" fill="#2a774a">check_spec.py check spec · strip spec spec_for_agent</text>
+<text x="54" y="567" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="12" fill="#5b6574">every file indexed, links resolve, sentences traced, nothing restated; then the agent's copy, traces removed</text>
+</svg>

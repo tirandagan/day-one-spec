@@ -38,7 +38,7 @@ acronym at first use; never praise.
      and go to the next prompt. Prompt 07 (the builder's design pages) is optional: offer it in one
      sentence and skip it if the user has no view.
 3. **Check.** After prompt 08, if `python3` is available, run
-   `python3 -I <this skill's folder>/scripts/check_spec.py check spec --arm D` and give the user
+   `python3 -I <this skill's folder>/scripts/check_spec.py check spec` and give the user
    its findings; fix a finding by re-running the prompt that owns the page, never by hand-editing
    a page. Then make the agent's copy:
    `python3 -I <this skill's folder>/scripts/check_spec.py strip spec spec_for_agent`.
