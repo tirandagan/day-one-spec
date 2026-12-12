@@ -108,7 +108,16 @@ spec's `notes.md`.
 - [`examples/shelf/`](../examples/shelf/): a complete spec the prompts produced, with the
   transcript and the check log.
 
-## Install for one project only
+## Install, update and remove
+
+The one-line installer clones the repository into `~/.claude/skills/day-one-spec`, or pulls the
+latest version if it is already there. Set `DAY_ONE_SPEC_HOME` to install somewhere else.
+
+```bash
+sh -c "$(curl -fsSL https://raw.githubusercontent.com/tirandagan/day-one-spec/main/scripts/install.sh)"
+```
+
+### Install for one project only
 
 ```bash
 # from your project's root folder
@@ -117,7 +126,7 @@ git clone https://github.com/tirandagan/day-one-spec.git .claude/skills/day-one-
 
 Then use `.claude/skills/day-one-spec/scripts/check_spec.py` in the commands above.
 
-## Remove
+### Remove
 
 Delete `~/.claude/skills/day-one-spec` (or the project's `.claude/skills/day-one-spec`). In a
 project, `notes.md` beside `spec/` only tracks progress: delete it to start over from stage 1;

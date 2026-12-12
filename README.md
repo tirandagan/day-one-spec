@@ -13,15 +13,16 @@ See a finished example: [a reading-group app's spec, and the conversation that w
 
 <table><tr>
 <td width="180" valign="middle"><a href="https://www.stevens.edu/"><img src="assets/stevens-logo.png" width="160" alt="Stevens Institute of Technology" /></a></td>
-<td valign="middle">Research by Tiran Dagan and William Eiers at <a href="https://www.stevens.edu/">Stevens Institute of Technology</a>, from a study of specification-driven development. The same pages are also written in reverse, from a finished application's records, so that an agent can rebuild it; that half is not in this repository.</td>
+<td valign="middle">Developed by Tiran Dagan at <a href="https://www.stevens.edu/">Stevens Institute of Technology</a>, with guidance from advisor William Eiers, from a study of specification-driven development. The same pages are also written in reverse, from a finished application's records, so that an agent can rebuild it; that half is not in this repository.</td>
 </tr></table>
 
 ## Quick start
 
-1. Install it for every project:
+1. Install it once, for every project (run the same line again later to update):
    ```bash
-   git clone https://github.com/tirandagan/day-one-spec.git ~/.claude/skills/day-one-spec
+   sh -c "$(curl -fsSL https://raw.githubusercontent.com/tirandagan/day-one-spec/main/scripts/install.sh)"
    ```
+   Or clone it by hand: `git clone https://github.com/tirandagan/day-one-spec.git ~/.claude/skills/day-one-spec`
 2. Open an empty project folder and start a new Claude Code session there.
 3. Type `/day-one-spec`, or just say *"I want to build an app where..."* or *"spec this idea"*.
 
@@ -149,12 +150,17 @@ codebase.
 - [How the skill runs the stages](SKILL.md)
 - [The layout and the rules every sentence follows](kit/instruments/spec_kit_v1/layout.md)
 
+## Questions or feedback
+
+Open an [issue](https://github.com/tirandagan/day-one-spec/issues), or write to Tiran Dagan at
+[tiran@tirandagan.com](mailto:tiran@tirandagan.com).
+
 ## Background
 
-Developed at [Stevens Institute of Technology](https://www.stevens.edu/) by Tiran Dagan and
-William Eiers, in a study of how much has to be specified before building a web application starts
-(paper in preparation, December 2026). The rules draw on Alistair Cockburn's *Writing Effective Use
-Cases* (2001), the requirements standard
+Developed by Tiran Dagan at [Stevens Institute of Technology](https://www.stevens.edu/), with
+guidance from advisor William Eiers, in a study of how much has to be specified before building a
+web application starts (paper in preparation, December 2026). The rules draw on Alistair
+Cockburn's *Writing Effective Use Cases* (2001), the requirements standard
 [ISO/IEC/IEEE 29148](https://www.iso.org/standard/72089.html), Karl Wiegers and Joy Beatty's
 *Software Requirements* (3rd edition, 2013), and the practice of keeping an agent's knowledge as a
 linked wiki of small pages read on demand. The checker verifies structure (indexing, links,
