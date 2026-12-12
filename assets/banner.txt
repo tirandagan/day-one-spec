@@ -21,4 +21,4 @@
           the specification, before any code exists
 
      Developed by Tiran Dagan, Stevens Institute of Technology
-       <STEVENS-EMAIL>  .  github.com/tirandagan/day-one-spec
+       tdagan@stevens.edu  .  github.com/tirandagan/day-one-spec
