@@ -110,12 +110,12 @@ spec's `notes.md`.
 
 ## Install, update and remove
 
-The one-line installer clones the repository into `~/.claude/skills/day-one-spec`, or pulls the
-latest version if it is already there. Set `DAY_ONE_SPEC_HOME` to install somewhere else.
+As a plugin (the quick start): `/plugin marketplace add tirandagan/day-one-spec`, then
+`/plugin install day-one-spec@day-one-spec`. Update with `/plugin marketplace update day-one-spec`;
+remove with `/plugin uninstall day-one-spec@day-one-spec`.
 
-```bash
-sh -c "$(curl -fsSL https://raw.githubusercontent.com/tirandagan/day-one-spec/main/scripts/install.sh)"
-```
+As a plain skill: clone the repository into `~/.claude/skills/day-one-spec` and `git pull` there
+to update.
 
 ### Install for one project only
 
@@ -126,10 +126,9 @@ git clone https://github.com/tirandagan/day-one-spec.git .claude/skills/day-one-
 
 Then use `.claude/skills/day-one-spec/scripts/check_spec.py` in the commands above.
 
-### Remove
+### Start a project over
 
-Delete `~/.claude/skills/day-one-spec` (or the project's `.claude/skills/day-one-spec`). In a
-project, `notes.md` beside `spec/` only tracks progress: delete it to start over from stage 1;
+In a project, `notes.md` beside `spec/` only tracks progress: delete it to start over from stage 1;
 pages already saved are kept and re-read.
 
 ## What the check prints

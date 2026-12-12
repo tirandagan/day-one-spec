@@ -1,0 +1,14 @@
+{
+  "name": "day-one-spec",
+  "version": "1.0.0",
+  "description": "Write the specification for a new web application before any code exists: eight interactive prompts that turn your answers into a small linked wiki a coding agent reads on demand.",
+  "author": {
+    "name": "Tiran Dagan",
+    "url": "https://github.com/tirandagan"
+  },
+  "homepage": "https://github.com/tirandagan/day-one-spec",
+  "repository": "https://github.com/tirandagan/day-one-spec",
+  "license": "MIT",
+  "keywords": ["specification", "requirements", "spec-driven", "claude-code", "skill"],
+  "skills": ["./"]
+}

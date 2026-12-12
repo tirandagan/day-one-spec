@@ -1,0 +1,15 @@
+{
+  "name": "day-one-spec",
+  "description": "Day-one spec: write the spec for a new web application before any code exists.",
+  "owner": {
+    "name": "Tiran Dagan",
+    "url": "https://github.com/tirandagan"
+  },
+  "plugins": [
+    {
+      "name": "day-one-spec",
+      "source": "./",
+      "description": "Eight interactive prompts that write spec/ from your answers only. Type /day-one-spec or say \"spec this idea\"."
+    }
+  ]
+}

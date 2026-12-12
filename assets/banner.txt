@@ -1,0 +1,24 @@
+                          .-"""-.
+                         /       \
+                        |  o   o  |
+                         \  ___  /
+                      .---'-----'---.
+                     /               \
+                    /   /         \   \
+                   |   |           |   |
+                   |   |           |   |\
+                   |   |           |   | \
+                   |   |           |    \ \
+          _________|___|___________|_____\_\___________
+         |     _____________________________________    |
+         |    |  who = ______                       |   |
+         |    |  outcome = ______                   |   |
+         |    |  does = ______                      |   |
+         |    |_____________________________________|   |
+         |______________________________________________|
+
+                  D A Y - O N E   S P E C
+          the specification, before any code exists
+
+     Developed by Tiran Dagan, Stevens Institute of Technology
+       <STEVENS-EMAIL>  .  github.com/tirandagan/day-one-spec

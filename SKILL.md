@@ -20,9 +20,11 @@ from, so the user can see where each line came from.
 Work in the user's project folder. Keep the user's words; use plain words yourself; expand every
 acronym at first use; never praise.
 
-1. **Start.** If `spec/` does not exist, create it, and create `notes.md` beside it with the line
-   `## Progress` and nothing else. If `notes.md` already has a `## Progress` section with a line
-   `done: NN`, continue from the next prompt instead of starting over.
+1. **Start.** If `spec/` does not exist, this is a first run: before saying anything else, print
+   `assets/banner.txt` from this skill's folder exactly as it is, in one fenced code block. Then
+   create `spec/`, and create `notes.md` beside it with the line `## Progress` and nothing else.
+   If `notes.md` already has a `## Progress` section with a line `done: NN`, continue from the
+   next prompt instead of starting over, and do not print the banner.
 2. **Run the prompts in order**, one per step, from this skill's folder:
    `kit/instruments/spec_kit_v1/prompts/interactive/01_product.md` to `08_index_and_check.md`.
    For each prompt:

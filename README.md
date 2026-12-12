@@ -18,11 +18,13 @@ See a finished example: [a reading-group app's spec, and the conversation that w
 
 ## Quick start
 
-1. Install it once, for every project (run the same line again later to update):
-   ```bash
-   sh -c "$(curl -fsSL https://raw.githubusercontent.com/tirandagan/day-one-spec/main/scripts/install.sh)"
+1. Install it once, for every project. In any Claude Code session, type:
+   ```text
+   /plugin marketplace add tirandagan/day-one-spec
+   /plugin install day-one-spec@day-one-spec
    ```
-   Or clone it by hand: `git clone https://github.com/tirandagan/day-one-spec.git ~/.claude/skills/day-one-spec`
+   (No Claude Code plugins? Clone it instead:
+   `git clone https://github.com/tirandagan/day-one-spec.git ~/.claude/skills/day-one-spec`)
 2. Open an empty project folder and start a new Claude Code session there.
 3. Type `/day-one-spec`, or just say *"I want to build an app where..."* or *"spec this idea"*.
 
